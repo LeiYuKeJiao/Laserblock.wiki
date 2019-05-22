@@ -6,12 +6,13 @@
 
 相比传统机器人结构件，Laserblock有以下优势：
 
-    1. Laserblock更具创造性：除了基础结构件外，你还可以根据需要自由定制结构件.
-       定制软件Lasermaker下载地址：http://www.lasermaker.com.cn ；
+1. Laserblock更具创造性：除了基础结构件外，你还可以根据需要自由定制结构件.
 
-    2. Laserblock是开源的：Laserblock遵循CC-BY开源协议，你可以免费下载设计图，你可以加入我们的开源社区，任何人都可以生产，任何人都可以改进；
+  定制软件Lasermaker下载地址：http://www.lasermaker.com.cn ；
 
-    3.Laserblock成本更低廉：只需一台激光切割机、一张木板，就可以批量生产。
+2. Laserblock是开源的：Laserblock遵循CC-BY开源协议，你可以免费下载设计图，你可以加入我们的开源社区，任何人都可以生产，任何人都可以改进；
+
+3.Laserblock成本更低廉：只需一台激光切割机、一张木板，就可以批量生产。
 
 Laserblock让机器人教育告别物质匮乏的年代，堆成小山、可以带回家的器材助力机器人教育成为新识字运动的先锋部队。
 
