@@ -2,7 +2,7 @@
 
 一.什么是Laserblock？
 
-    Laserblock是由中国电子学会现代教育技术分会创客教育专家委员会负责设计和品牌运营，由雷宇激光承制的一款开源结构件。
+Laserblock是由中国电子学会现代教育技术分会创客教育专家委员会负责设计和品牌运营，由雷宇激光承制的一款开源结构件。
 
 相比传统机器人结构件，Laserblock有以下优势：
 
@@ -33,9 +33,11 @@ Laserblock编辑软件LaserMaker下载地址：http://www.lasermaker.com.cn
 
 创客教育普惠课程针对学校的非盈利用途整理了一个网盘，欢迎老师们下载，如果是营利性的用途麻烦吴老师联系，普及创客教育，你我共行动。
 
-链接：https://pan.baidu.com/s/1CvxwxDvf0hy2TFo30vVEKw密码：or28
+    链接：https://pan.baidu.com/s/1CvxwxDvf0hy2TFo30vVEKw密码：or28
+ 
+Laserblock教学课程下载
 
-Laserblock教学课程下载，链接：https://pan.baidu.com/s/1uX6A0AC7bdTD4EHgGJ3Cjg 密码：crzc
+    链接：https://pan.baidu.com/s/1uX6A0AC7bdTD4EHgGJ3Cjg 密码：crzc
 
 四.laserblock课程所需配件
 
